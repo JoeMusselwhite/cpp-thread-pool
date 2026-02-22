@@ -1,0 +1,3 @@
+/Users/joemusselwhite/Desktop/CppThreadPool/build/CMakeFiles/thread_pool_demo.dir
+/Users/joemusselwhite/Desktop/CppThreadPool/build/CMakeFiles/edit_cache.dir
+/Users/joemusselwhite/Desktop/CppThreadPool/build/CMakeFiles/rebuild_cache.dir
